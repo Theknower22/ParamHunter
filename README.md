@@ -1,14 +1,19 @@
-# 🔍 ParamHunter – Advanced Hidden Parameter & JS Recon Tool
+---
 
-ParamHunter is a stealthy Python-based reconnaissance tool...
+## 🔧 Usage Guide – Full Instructions
 
-## 🚀 Features
-- 🔎 Discover URL parameters...
-- 📜 Parse external JavaScript...
-...
-## 🔧 Usage
-python3 paramhunter.py --url https://example.com --save
-...
+ParamHunter is a CLI-based Python tool designed for ethical hackers, penetration testers, and bug bounty hunters. It helps discover hidden URL parameters and sensitive tokens in JavaScript files.
 
-## ⚠️ Legal Disclaimer
-This tool is developed for educational...
+---
+
+### ✅ 1. Run a Basic Scan
+
+Scan a target website and extract parameters and JS files:
+
+```bash
+python3 paramhunter.py --url https://target.com
+
+💾 Save Output Automatically
+
+python3 paramhunter.py --url https://target.com --save
+
